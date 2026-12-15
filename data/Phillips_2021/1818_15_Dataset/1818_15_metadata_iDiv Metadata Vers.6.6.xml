@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<mstns:Metadata xmlns="http://tempuri.org/XMLSchema.xsd" xmlns:mstns="http://tempuri.org/XMLSchema.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <mstns:Data_Provider_Contact_Details>
+    <mstns:Name>Helen R. P. Phillips</mstns:Name>
+    <mstns:Email>helen.phillips@idiv.de</mstns:Email>
+    <mstns:Role>
+      <mstns:Data_Creator>true</mstns:Data_Creator>
+      <mstns:Data_Manager>true</mstns:Data_Manager>
+      <mstns:Data_Owner>true</mstns:Data_Owner>
+      <mstns:Primary_Contact>true</mstns:Primary_Contact>
+    </mstns:Role>
+    <mstns:Affiliation>iDiv</mstns:Affiliation>
+    <mstns:Country>Germany</mstns:Country>
+    <mstns:Research_Group>
+      <mstns:Research_Group>Experimental Interaction Ecology</mstns:Research_Group>
+    </mstns:Research_Group>
+  </mstns:Data_Provider_Contact_Details>
+  <mstns:Dataset>
+    <mstns:Project_or_Workshop_or_Thesis_Title>sWorm Workshop</mstns:Project_or_Workshop_or_Thesis_Title>
+    <mstns:Dataset_Title>Global distribution of earthworm diversity (Version 1.1)</mstns:Dataset_Title>
+    <mstns:Short_Abstract>Dataset for the analysis presented in the manuscript "Global distribution of earthworm diversity", as corrected in the erratum</mstns:Short_Abstract>
+    <mstns:Keywords>earthworms, species richness, abundance, biomass, global, soil</mstns:Keywords>
+    <mstns:Data_Access_Policy>Open (CC BY 4.0)</mstns:Data_Access_Policy>
+    <mstns:Data_Origin>Data Compilation</mstns:Data_Origin>
+    <mstns:Status_Of_The_Data_Collection>Completed</mstns:Status_Of_The_Data_Collection>
+  </mstns:Dataset>
+  <mstns:Persons_Associated_With_Dataset>
+    <mstns:Name>Nico Eisenhauer</mstns:Name>
+    <mstns:Email>nico.eisenhauer@idiv.de</mstns:Email>
+    <mstns:Role>
+      <mstns:Data_Manager>true</mstns:Data_Manager>
+      <mstns:Data_Owner>true</mstns:Data_Owner>
+      <mstns:Primary_Contact>true</mstns:Primary_Contact>
+    </mstns:Role>
+    <mstns:Affiliation>iDiv</mstns:Affiliation>
+    <mstns:Country>Germany</mstns:Country>
+    <mstns:Research_Group>
+      <mstns:Research_Group>Experimental Interaction Ecology</mstns:Research_Group>
+    </mstns:Research_Group>
+  </mstns:Persons_Associated_With_Dataset>
+  <mstns:Persons_Associated_With_Dataset>
+    <mstns:Name>Erin Cameron</mstns:Name>
+    <mstns:Email>Erin.Cameron@smu.ca</mstns:Email>
+    <mstns:Affiliation>Saint Mary's University</mstns:Affiliation>
+    <mstns:Country>Canada</mstns:Country>
+  </mstns:Persons_Associated_With_Dataset>
+  <mstns:Habitat>
+    <mstns:Terrestrial>true</mstns:Terrestrial>
+  </mstns:Habitat>
+  <mstns:Taxonomic_Scope>
+    <mstns:Animalia>true</mstns:Animalia>
+  </mstns:Taxonomic_Scope>
+  <mstns:Spatial_Cover>
+    <mstns:Coverage>Global</mstns:Coverage>
+  </mstns:Spatial_Cover>
+  <mstns:Additional_Information>
+    <mstns:How_To_Cite_Dataset>Phillips, H. R. P. et al.(2019). Global distribution of earthworm diversity (Version 1.1) . Dataset available at iDiv Data Repository. http://idata.idiv.de/ddm/Data/ShowData/1818</mstns:How_To_Cite_Dataset>
+    <mstns:Publications_Based_On_This_Dataset>Erratum for the Report “Global distribution of earthworm diversity” by H. R. P. Phillips, C. A. Guerra, M. L. C. Bartz, M. J. I. Briones, G. Brown, T. W. Crowther, O. Ferlian, K. B. Gongalsky, J. van den Hoogen, J. Krebs, A. Orgiazzi, D. Routh, B. Schwarz, E. M. Bach, J. Bennett, U. Brose, T. Decaëns, B. König-Ries, M. Loreau, J. Mathieu, C. Mulder, W. H. van der Putten, K. S. Ramirez, M. C. Rillig, D. Russell, M. Rutgers, M. P. Thakur, F. T. de Vries, D. H. Wall, D. A. Wardle, M. Arai, F. O. Ayuke, G. H. Baker, R. Beauséjour, J. C. Bedano, K. Birkhofer, E. Blanchart, B. Blossey, T. Bolger, R. L. Bradley, M. A. Callaham, Y. Capowiez, M. E. Caulfield, A. Choi, F. V. Crotty, A. Dávalos, D. J. Diaz Cosin, A. Dominguez, A. E. Duhour, N. van Eekeren, C. Emmerling, L. B. Falco, R. Fernández, S. J. Fonte, C. Fragoso, A. L. C. Franco, M. Fugère, A. T. Fusilero, S. Gholami, M. J. Gundale, M. Gutiérrez López, D. K. Hackenberger, L. M. Hernández, T. Hishi, A. R. Holdsworth, M. Holmstrup, K. N. Hopfensperger, E. Huerta Lwanga, V. Huhta, T. T. Hurisso, B. V. Iannone III, M. Iordache, M. Joschko, N. Kaneko, R. Kanianska, A. M. Keith, C. A. Kelly, M. L. Kernecker, J. Klaminder, A. W. Koné, Y. Kooch, S. T. Kukkonen, H. Lalthanzara, D. R. Lammel, I. M. Lebedev, Y. Li, J. B. Jesus Lidon, N. K. Lincoln, S. R. Loss, R. Marichal, R. Matula, J. H. Moos, G. Moreno, A. Morón-Ríos, B. Muys, J. Neirynck, L. Norgrove, M. Novo, V. Nuutinen, V. Nuzzo, M. Rahman P, J. Pansu, S. Paudel, G. Pérès, L. Pérez-Camacho, R. Piñeiro, J.-F. Ponge, M. I. Rashid, S. Rebollo, J. Rodeiro-Iglesias, M. Á. Rodríguez, A. M. Roth, G. X. Rousseau, A. Rozen, E. Sayad, L. van Schaik, B. C. Scharenbroch, M. Schirrmann, O. Schmidt, B. Schröder, J. Seeber, M. P. Shashkov, J. Singh, S. M. Smith, M. Steinwandter, J. A. Talavera, D. Trigo, J. Tsukamoto, A. W. de Valença, S. J. Vanek, I. Virto, A. A. Wackett, M. W. Warren, N. H. Wehr, J. K. Whalen, M. B. Wironen, V. Wolters, I. V. Zenkova, W. Zhang, E. K. Cameron, N. Eisenhauer.Science369,eabd9834(2020).DOI:10.1126/science.abd9834</mstns:Publications_Based_On_This_Dataset>
+    <mstns:Publications_Based_On_This_Dataset>Dataset: https://doi.org/10.25829/idiv.1804-5-2593</mstns:Publications_Based_On_This_Dataset>
+    <mstns:Publications_Based_On_This_Dataset>Code: https://github.com/helenphillips/GlobalEWDiversity</mstns:Publications_Based_On_This_Dataset>
+    <mstns:Projects_That_Are_Related_To_This_Dataset>sWorm project</mstns:Projects_That_Are_Related_To_This_Dataset>
+  </mstns:Additional_Information>
+</mstns:Metadata>

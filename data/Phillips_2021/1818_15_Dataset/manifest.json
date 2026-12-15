@@ -1,0 +1,37 @@
+﻿{
+  "id": 1818,
+  "version": 15,
+  "versionId": 6185,
+  "title": "Global distribution of earthworm diversity (Version 1.1)",
+  "description": "Dataset for the analysis presented in the manuscript \"Global distribution of earthworm diversity\", as corrected in the erratum",
+  "dataStructureId": 0,
+  "metadataStructureId": 14,
+  "isPublic": true,
+  "publicationDate": "1/1/0001 12:00:00 AM",
+  "versionName": null,
+  "versionPublicAccess": false,
+  "versionPublicAccessDate": "1/1/0001 12:00:00 AM",
+  "additionalInformations": {
+    "author": "Helen R. P. Phillips,Nico Eisenhauer,Erin Cameron",
+    "description": "Dataset for the analysis presented in the manuscript \"Global distribution of earthworm diversity\", as corrected in the erratum",
+    "title": "Global distribution of earthworm diversity (Version 1.1)",
+    "email": "helen.phillips@idiv.de,nico.eisenhauer@idiv.de,Erin.Cameron@smu.ca",
+    "subject": "earthworms, species richness, abundance, biomass, global, soil"
+  },
+  "parties": {},
+  "versionDate": "9/13/2023 7:16:29 AM",
+  "names": {
+    "helen R. P. Phillips": {
+      "givenName": "Helen R. P.",
+      "familyName": "Phillips"
+    },
+    "nico Eisenhauer": {
+      "givenName": "Nico",
+      "familyName": "Eisenhauer"
+    },
+    "erin Cameron": {
+      "givenName": "Erin",
+      "familyName": "Cameron"
+    }
+  }
+}
