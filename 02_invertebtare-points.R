@@ -63,32 +63,37 @@ if(length(path0)<1){
         EWID = EW_sites$EWID,
         NMID = nematodes$NMID, 
         dis_deg = NA, 
-        dis_km = NA)
+        dis_km = NA) %>% 
+        mutate(core = sample(1:16, nrow(.), replace = TRUE)) %>% 
+        split(.$core)
     
+    sparsed1 <- mclapply(a, function(xx){
+        xx %>% 
+            # slice(1:10000) %>% 
+            mutate(nm_lat  = nematodes$lat_nm[NMID], 
+                   ew_lat  = EW_sites$lat_ew[EWID], 
+                   nm_lon  = nematodes$lon_nm[NMID],
+                   ew_lon  = EW_sites$lon_ew[EWID], 
+                   dis_lat = abs(ew_lat - nm_lat), 
+                   dis_lon = abs(ew_lon - nm_lon),
+                   dis_deg = case_when(dis_lat > dis_lon ~ dis_lat, TRUE ~ dis_lon)   
+            ) %>% 
+            select(-ends_with(c("lat", "lon"))) %>% 
+            filter(dis_deg < 0.5)
+    }, mc.cores = 16) %>% 
+        map_dfr(rbind)
     
-    result_deg <- mclapply(
-        1:nrow(a), 
-        FUN = function(i){
-            max(
-                abs(
-                    c(
-                        nematodes[a$NMID[i],]$lat_nm - EW_sites[a$EWID[i],]$lat_ew, 
-                        nematodes[a$NMID[i],]$lon_nm - EW_sites[a$EWID[i],]$lon_ew
-                    )
-                )
-            )
-        }, 
-        # SIMPLIFY = TRUE, 
-        mc.cores = 16
-    )
-    
-    result_deg <- purrr::flatten_dbl(result_deg)
-    
-    a$dis_deg <- result_deg
-    
-    sparsed1 <- dplyr::filter(a, dis_deg < 0.5)
-    
-    
+    # result_deg <- mclapply(
+    #     1:nrow(a),
+    #     FUN = function(i){max(abs(c(
+    #         nematodes[a$NMID[i],]$lat_nm - EW_sites[a$EWID[i],]$lat_ew,
+    #         nematodes[a$NMID[i],]$lon_nm - EW_sites[a$EWID[i],]$lon_ew
+    #     )))},
+    #     mc.cores = 16
+    # )
+    # result_deg <- purrr::flatten_dbl(result_deg)
+    # a$dis_deg <- result_deg
+    # sparsed1 <- dplyr::filter(a, dis_deg < 0.5)
     
     path <- Sys.time() |>
         as.character() |>
