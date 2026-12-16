@@ -140,6 +140,8 @@ random_points <- random_points %>%
         "Shrubland","Herbaceous wetland", "Moss and lichen", "Tree cover"
     ))
 EW_NM_points <- EW_NM_points %>% 
+    mutate(worldcover = case_when(lon == 50.77 & lat == 61.68 ~ "Cropland", 
+        TRUE ~ worldcover)) %>% # Сыктывкар, оставить! 
     filter(worldcover %in% c(
         "Bare sparse vegetation", "Cropland", "Grassland", 
         "Shrubland","Herbaceous wetland", "Moss and lichen", "Tree cover"
