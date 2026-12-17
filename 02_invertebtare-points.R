@@ -191,3 +191,6 @@ EW_NM_points <- sf::st_as_sf(
 save(list = "EW_NM_points", file = paste0("data/EW-NM-points_", path, ".RData"))
 cat("\nSubtask 2.3 finished:\n"); Sys.time() - time1; cat("\n")
 cat("\nTask 02 finished:\n"); Sys.time() - time0; cat("\n")
+
+
+#### Включить еще другие данные по дождевым червям? Число видов, биомасса? ------------
